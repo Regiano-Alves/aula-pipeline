@@ -32,6 +32,6 @@ jobs: # define os trabalhos (jobs) que serão executados no workflow
       run: npm install # comando para instalar as dependências do projeto usando npm                            
 
     - name: Run tests # passo para executar os testes do projeto
-      run: npm jest # comando para executar os testes do projeto npm
+      run: npx jest # comando para executar os testes do projeto npm
 
 
